@@ -3,65 +3,219 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Alex Morgan | Portfolio</title>
+  <meta name="description" content="Portfolio of Sanjay Sajnani, Software Engineer specializing in Agentic AI and Cloud Computing.">
+  <title>Sanjay Sajnani — Software Engineer</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <nav>
-    <a class="logo" href="#home">AM.</a>
-    <button class="menu-button" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
-    <div class="nav-links">
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </div>
-  </nav>
+  <div class="cursor-glow" aria-hidden="true"></div>
 
-  <main>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Go to top">
+        <span>SS</span>
+        <span class="brand-dot"></span>
+      </a>
+      <button class="menu-button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#stack">Stack</a>
+        <a class="nav-contact" href="#contact">Let’s talk <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
     <section class="hero" id="home">
-      <p class="eyebrow">Hello, I'm Alex</p>
-      <h1>Frontend developer creating simple, useful experiences.</h1>
-      <p class="intro">I turn ideas into clean websites that look good and work well on every screen.</p>
-      <a class="button" href="#projects">View my work</a>
+      <div class="hero-copy reveal">
+        <div class="availability"><span></span> Available for opportunities</div>
+        <p class="hero-kicker">Software Engineer <i>/</i> Pune, India</p>
+        <h1>I build intelligent products <em>for the real world.</em></h1>
+        <p class="hero-intro">Agentic AI, RAG systems, and cloud-native ideas—engineered into fast, practical software.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore projects <span>↓</span></a>
+          <a class="text-link" href="https://github.com/TELIBO" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-label="Engineering focus">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="core">
+          <span class="core-label">Current focus</span>
+          <strong>AI<br>Systems</strong>
+        </div>
+        <div class="floating-tag tag-one">LangGraph</div>
+        <div class="floating-tag tag-two">AWS</div>
+        <div class="floating-tag tag-three">RAG</div>
+      </div>
+
+      <div class="hero-index" aria-hidden="true">01 <span>/</span> 05</div>
     </section>
 
-    <section id="about">
-      <p class="section-label">About</p>
-      <h2>Focused on clarity and detail.</h2>
-      <p>I’m a developer who enjoys building thoughtful interfaces, accessible layouts, and fast digital experiences.</p>
-    </section>
-
-    <section id="projects">
-      <p class="section-label">Selected work</p>
-      <div class="project-grid">
-        <article class="project">
-          <div class="project-number">01</div>
-          <h3>Studio Website</h3>
-          <p>Brand website with an editorial layout.</p>
-        </article>
-        <article class="project">
-          <div class="project-number">02</div>
-          <h3>Task App</h3>
-          <p>A clean and friendly productivity app.</p>
-        </article>
-        <article class="project">
-          <div class="project-number">03</div>
-          <h3>Weather Dashboard</h3>
-          <p>Real-time weather in a minimal interface.</p>
-        </article>
+    <section class="ticker" aria-label="Areas of expertise">
+      <div class="ticker-track">
+        <span>Agentic AI</span><b>✦</b><span>RAG Systems</span><b>✦</b><span>LangGraph</span><b>✦</b><span>Cloud Computing</span><b>✦</b>
+        <span>Agentic AI</span><b>✦</b><span>RAG Systems</span><b>✦</b><span>LangGraph</span><b>✦</b><span>Cloud Computing</span><b>✦</b>
       </div>
     </section>
 
-    <section id="contact">
-      <p class="section-label">Contact</p>
-      <h2>Have a project in mind?</h2>
-      <a class="email-link" href="mailto:alex@example.com">alex@example.com</a>
+    <section class="about section-pad" id="about">
+      <div class="section-heading reveal">
+        <p><span>01</span> About</p>
+      </div>
+      <div class="about-grid">
+        <h2 class="reveal">Turning emerging technology into <em>useful software.</em></h2>
+        <div class="about-copy reveal">
+          <p>I’m Sanjay Sajnani, a software engineer passionate about the intersection of artificial intelligence, cloud computing, and engineering.</p>
+          <p>I enjoy experimenting with emerging technologies, improving retrieval systems, and building applications that solve practical problems.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience section-pad">
+      <div class="section-heading reveal">
+        <p><span>02</span> Experience</p>
+      </div>
+      <article class="experience-card reveal">
+        <div class="experience-meta">
+          <span class="experience-year">0.5 year</span>
+          <span>MNC · India</span>
+        </div>
+        <div class="experience-main">
+          <h3>Loan Pilot AI</h3>
+          <p>Contributed to a financial AI pilot focused on reliable loan and EMI calculations.</p>
+          <ul>
+            <li>FOIR calculation</li>
+            <li>Maximum EMI analysis</li>
+            <li>Financial data validation</li>
+            <li>Mock API integration</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section class="work section-pad" id="work">
+      <div class="section-heading reveal">
+        <p><span>03</span> Selected work</p>
+        <a href="https://github.com/TELIBO" target="_blank" rel="noreferrer">View GitHub ↗</a>
+      </div>
+
+      <div class="project-list">
+        <a class="project-card project-featured reveal" href="https://github.com/TELIBO/MockSensei" target="_blank" rel="noreferrer">
+          <div class="project-top">
+            <span>01</span>
+            <span class="project-arrow">↗</span>
+          </div>
+          <div class="project-art art-mock">
+            <div class="chat-window">
+              <div class="window-bar"><i></i><i></i><i></i></div>
+              <div class="chat-question">Tell me about a challenging project.</div>
+              <div class="chat-answer"></div>
+              <div class="chat-answer short"></div>
+            </div>
+            <div class="score-card"><strong>92</strong><span>AI Score</span></div>
+          </div>
+          <div class="project-info">
+            <div>
+              <p>AI Interview Platform</p>
+              <h3>MockMantra</h3>
+            </div>
+            <p class="project-description">Role-specific interview practice with voice and text, AI feedback, ratings, and suggested answers.</p>
+          </div>
+        </a>
+
+        <a class="project-card reveal" href="https://github.com/TELIBO/corrective-rag" target="_blank" rel="noreferrer">
+          <div class="project-top">
+            <span>02</span>
+            <span class="project-arrow">↗</span>
+          </div>
+          <div class="project-art art-rag">
+            <div class="rag-node node-a">Query</div>
+            <div class="rag-line line-a"></div>
+            <div class="rag-node node-b">Retrieve</div>
+            <div class="rag-line line-b"></div>
+            <div class="rag-node node-c">Reflect</div>
+            <div class="rag-node node-d">Answer</div>
+          </div>
+          <div class="project-info">
+            <div>
+              <p>Agentic Retrieval</p>
+              <h3>Corrective RAG</h3>
+            </div>
+            <p class="project-description">Hybrid retrieval, reranking, web fallback, and reflective correction workflows built with LangGraph.</p>
+          </div>
+        </a>
+
+        <a class="project-card reveal" href="https://github.com/TELIBO/VoiceControlledCar" target="_blank" rel="noreferrer">
+          <div class="project-top">
+            <span>03</span>
+            <span class="project-arrow">↗</span>
+          </div>
+          <div class="project-art art-car">
+            <div class="sound-ring ring-a"></div>
+            <div class="sound-ring ring-b"></div>
+            <div class="car-shell"><span></span><span></span></div>
+          </div>
+          <div class="project-info">
+            <div>
+              <p>Assistive Robotics</p>
+              <h3>Voice Controlled Car</h3>
+            </div>
+            <p class="project-description">Arduino vehicle using voice commands, exploring hands-free movement and assistive applications.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="stack section-pad" id="stack">
+      <div class="section-heading reveal">
+        <p><span>04</span> Tech stack</p>
+      </div>
+      <div class="stack-grid reveal">
+        <div><span>Languages</span><p>Java · Python · JavaScript · SQL</p></div>
+        <div><span>AI & Backend</span><p>LangChain · LangGraph · FastAPI · Node.js</p></div>
+        <div><span>Web</span><p>HTML · CSS · React</p></div>
+        <div><span>Cloud & Data</span><p>AWS · MongoDB · MySQL · Git</p></div>
+      </div>
+    </section>
+
+    <section class="learning section-pad">
+      <div class="learning-copy reveal">
+        <p class="section-kicker">Currently exploring</p>
+        <h2>Always learning.<br><em>Always building.</em></h2>
+      </div>
+      <ul class="learning-list reveal">
+        <li><span>01</span> Advanced Agentic AI workflows</li>
+        <li><span>02</span> RAG and retrieval optimization</li>
+        <li><span>03</span> AWS and cloud infrastructure</li>
+        <li><span>04</span> Data structures and algorithms</li>
+      </ul>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div class="contact-inner reveal">
+        <p>Have an idea or opportunity?</p>
+        <h2>Let’s build something <em>meaningful.</em></h2>
+        <a class="contact-button" href="https://www.linkedin.com/in/sanjay-sajnani-b8a301256/" target="_blank" rel="noreferrer">
+          <span>Connect on LinkedIn</span><b>↗</b>
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; <span id="year"></span> Sanjay Sajnani</p>
+      <div class="social-links">
+        <a href="https://github.com/TELIBO" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/sanjay-sajnani-b8a301256/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://leetcode.com/TELIBO/" target="_blank" rel="noreferrer">LeetCode</a>
+      </div>
+      <a class="back-top" href="#top">Back to top ↑</a>
     </section>
   </main>
-
-  <footer>
-    <p>&copy; <span id="year"></span> Alex Morgan</p>
-  </footer>
 
   <script src="script.js"></script>
 </body>
