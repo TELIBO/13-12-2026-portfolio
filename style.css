@@ -80,6 +80,14 @@ a { color: inherit; }
 
 .brand:hover { border-color: var(--lime); color: var(--lime); }
 
+.brand-image {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 34%;
+}
+
 .brand-dot {
   position: absolute;
   right: -2px;
